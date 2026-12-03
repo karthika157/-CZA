@@ -1,0 +1,447 @@
+{
+  "users": {
+    "demo-student-alex": {
+      "account": {
+        "id": "demo-student-alex",
+        "name": "Alex Rivera",
+        "email": "alex.rivera@careeros.edu",
+        "isDemo": true,
+        "createdAt": "2026-09-01T10:00:00.000Z"
+      },
+      "passwordHash": "ad826286fcb4e28f0989cddbb47b2e76:de0f246ef7df8461776e4da835a69e75ee4a9808d1a4ac06f45fab7347c16dbff8acd5f9faeee50373ac6cd5b44845e276c24ee9205606cc40d3b28cc23530cd"
+    }
+  },
+  "workspaces": {
+    "demo-student-alex": {
+      "user": {
+        "id": "demo-student-alex",
+        "name": "Alex Rivera",
+        "email": "alex.rivera@careeros.edu",
+        "isDemo": true,
+        "createdAt": "2026-09-01T10:00:00.000Z"
+      },
+      "onboardingCompleted": true,
+      "education": {
+        "degree": "B.S. in Computer Science",
+        "major": "Computer Science & Applied Math",
+        "university": "Pacific State University",
+        "graduationYear": "2027",
+        "gpa": "3.78"
+      },
+      "careerGoal": "Artificial Intelligence Engineer",
+      "skillLevel": "Intermediate",
+      "interests": [
+        "Large Language Models",
+        "Retrieval Systems",
+        "Backend APIs",
+        "Open Source"
+      ],
+      "weeklyHoursGoal": 12,
+      "skills": [
+        {
+          "name": "Python",
+          "level": 82,
+          "category": "Programming",
+          "requiredForGoal": true
+        },
+        {
+          "name": "PyTorch",
+          "level": 55,
+          "category": "Deep Learning",
+          "requiredForGoal": true
+        },
+        {
+          "name": "Linear Algebra & Probability",
+          "level": 68,
+          "category": "Foundations",
+          "requiredForGoal": true
+        },
+        {
+          "name": "LLM Prompting & RAG",
+          "level": 74,
+          "category": "Applied AI",
+          "requiredForGoal": true
+        },
+        {
+          "name": "Scikit-Learn",
+          "level": 70,
+          "category": "Machine Learning",
+          "requiredForGoal": true
+        },
+        {
+          "name": "FastAPI & Model Serving",
+          "level": 48,
+          "category": "Deployment",
+          "requiredForGoal": true
+        },
+        {
+          "name": "SQL & Vector Databases",
+          "level": 62,
+          "category": "Data",
+          "requiredForGoal": true
+        },
+        {
+          "name": "Git & Docker",
+          "level": 52,
+          "category": "Engineering",
+          "requiredForGoal": true
+        }
+      ],
+      "weeklyLogs": [
+        {
+          "weekLabel": "Wk 1",
+          "hours": 8,
+          "modulesCompleted": 2
+        },
+        {
+          "weekLabel": "Wk 2",
+          "hours": 11,
+          "modulesCompleted": 3
+        },
+        {
+          "weekLabel": "Wk 3",
+          "hours": 9,
+          "modulesCompleted": 2
+        },
+        {
+          "weekLabel": "Wk 4",
+          "hours": 13,
+          "modulesCompleted": 4
+        },
+        {
+          "weekLabel": "Wk 5",
+          "hours": 10,
+          "modulesCompleted": 3
+        },
+        {
+          "weekLabel": "Current",
+          "hours": 7,
+          "modulesCompleted": 2
+        }
+      ],
+      "assessmentResult": {
+        "completedAt": "2026-10-12T14:20:00.000Z",
+        "answers": {
+          "enjoyment": "Building intelligent systems and experimenting with models",
+          "problemStyle": "Analytical debugging and empirical evaluation",
+          "workFocus": "Applied AI pipelines & backend APIs"
+        },
+        "summary": "Strong affinity for Python systems, quantitative modeling, and building practical AI products that ship to real users.",
+        "recommendedPaths": [
+          {
+            "title": "Artificial Intelligence Engineer",
+            "matchPercent": 94,
+            "summary": "Combine Python, PyTorch, and retrieval architectures to ship reliable AI applications.",
+            "requiredSkills": [
+              "Python",
+              "PyTorch",
+              "LLM Prompting & RAG",
+              "FastAPI & Model Serving"
+            ],
+            "futureOutlook": "Rapid internship and new-grad hiring across AI labs and product engineering teams.",
+            "firstStep": "Complete your PyTorch neural network project and containerize the inference endpoint."
+          },
+          {
+            "title": "Data Scientist",
+            "matchPercent": 84,
+            "summary": "Apply statistical experimentation, SQL analytics, and predictive modeling to product metrics.",
+            "requiredSkills": [
+              "Python",
+              "SQL Analytics",
+              "Statistics & A/B Testing",
+              "Scikit-Learn"
+            ],
+            "futureOutlook": "Steady demand in marketplace, fintech, and product analytics teams.",
+            "firstStep": "Practice cohort SQL analysis and A/B test evaluation."
+          },
+          {
+            "title": "Full-Stack Software Engineer",
+            "matchPercent": 78,
+            "summary": "Build end-to-end web products with TypeScript, React, APIs, and relational databases.",
+            "requiredSkills": [
+              "TypeScript",
+              "React & State Architecture",
+              "Node.js & Express",
+              "PostgreSQL & Schema Design"
+            ],
+            "futureOutlook": "High baseline demand across software companies of every stage.",
+            "firstStep": "Ship a full-stack TypeScript web project with automated tests."
+          }
+        ]
+      },
+      "roadmap": {
+        "goal": "Artificial Intelligence Engineer",
+        "generatedAt": "2026-10-12T14:25:00.000Z",
+        "nextRecommendedAction": "Intermediate Stage · Build a document Q&A pipeline using embeddings and RAG",
+        "stages": [
+          {
+            "stage": "Beginner",
+            "focus": "Python, math foundations, and classical machine learning pipelines",
+            "milestones": [
+              {
+                "id": "ai-b-1",
+                "title": "Master NumPy, Pandas, and clean Python data workflows",
+                "description": "Build fluency in vectorized arrays, dataframe cleaning, and exploratory analysis.",
+                "cadence": "Weekly",
+                "timeframe": "Weeks 1–2",
+                "skills": [
+                  "Python",
+                  "SQL & Vector Databases"
+                ],
+                "completed": true
+              },
+              {
+                "id": "ai-b-2",
+                "title": "Linear algebra, gradients, and probability intuition",
+                "description": "Understand matrix multiplication, partial derivatives, and Bayes theorem for ML.",
+                "cadence": "Weekly",
+                "timeframe": "Weeks 3–4",
+                "skills": [
+                  "Linear Algebra & Probability"
+                ],
+                "completed": true
+              },
+              {
+                "id": "ai-b-3",
+                "title": "Train & evaluate 3 classical ML models with Scikit-Learn",
+                "description": "Practice cross-validation, precision/recall tradeoffs, and feature engineering.",
+                "cadence": "Monthly",
+                "timeframe": "Month 1",
+                "skills": [
+                  "Scikit-Learn",
+                  "Python"
+                ],
+                "completed": true
+              }
+            ]
+          },
+          {
+            "stage": "Intermediate",
+            "focus": "Neural networks in PyTorch, transformers, and Retrieval-Augmented Generation",
+            "milestones": [
+              {
+                "id": "ai-i-1",
+                "title": "Implement neural networks from scratch and in PyTorch",
+                "description": "Build training loops, loss curves, and regularization in PyTorch.",
+                "cadence": "Weekly",
+                "timeframe": "Weeks 5–7",
+                "skills": [
+                  "PyTorch"
+                ],
+                "completed": true
+              },
+              {
+                "id": "ai-i-2",
+                "title": "Build a document Q&A pipeline using embeddings and RAG",
+                "description": "Chunk documents, index embeddings in a vector store, and ground LLM responses.",
+                "cadence": "Monthly",
+                "timeframe": "Month 2",
+                "skills": [
+                  "LLM Prompting & RAG",
+                  "SQL & Vector Databases"
+                ],
+                "completed": false
+              }
+            ]
+          },
+          {
+            "stage": "Advanced",
+            "focus": "Production evaluation, fine-tuning, and scalable API deployment",
+            "milestones": [
+              {
+                "id": "ai-a-1",
+                "title": "Containerize and deploy an inference service with FastAPI & Docker",
+                "description": "Add request validation, latency logging, and structured evaluation benchmarks.",
+                "cadence": "Monthly",
+                "timeframe": "Month 3",
+                "skills": [
+                  "FastAPI & Model Serving",
+                  "Git & Docker"
+                ],
+                "completed": false
+              },
+              {
+                "id": "ai-a-2",
+                "title": "Run automated LLM evaluation harnesses & publish portfolio case study",
+                "description": "Benchmark accuracy, latency, and hallucination rates with reproducible metrics.",
+                "cadence": "Monthly",
+                "timeframe": "Month 4",
+                "skills": [
+                  "LLM Prompting & RAG",
+                  "PyTorch"
+                ],
+                "completed": false
+              }
+            ]
+          }
+        ]
+      },
+      "completedCourseIds": [
+        "course-cs50p",
+        "course-ml-spec",
+        "course-dlai-rag"
+      ],
+      "projects": [
+        {
+          "id": "demo-proj-1",
+          "title": "Syllabus & Lecture Note RAG Assistant",
+          "description": "Built a semantic search and citation-grounded Q&A assistant over university CS lecture PDFs using chunked embeddings and FastAPI.",
+          "difficulty": "Intermediate",
+          "techStack": [
+            "Python",
+            "FastAPI",
+            "Vector DB",
+            "Scikit-Learn"
+          ],
+          "repoUrl": "https://github.com/example/lecture-rag",
+          "completedAt": "2026-10-28",
+          "status": "Completed",
+          "resumeBullets": [
+            "Engineered a retrieval-augmented Q&A service indexing 420+ pages of CS course PDFs with sub-900ms median response latency.",
+            "Implemented source-citation verification and chunk overlap tuning, improving answer grounding accuracy across 60 evaluation queries."
+          ],
+          "linkedinSummary": "Designed and shipped a citation-grounded Lecture Note RAG Assistant in Python & FastAPI to help students query technical course material quickly."
+        },
+        {
+          "id": "demo-proj-2",
+          "title": "Student Course Load & GPA Predictor",
+          "description": "Trained gradient-boosted regression models on anonymized academic scheduling features with interactive SHAP explanations.",
+          "difficulty": "Beginner",
+          "techStack": [
+            "Python",
+            "Pandas",
+            "Scikit-Learn"
+          ],
+          "completedAt": "2026-09-19",
+          "status": "Completed",
+          "resumeBullets": [
+            "Trained and cross-validated Scikit-Learn ensemble models on 2,400+ historical course enrollment records (R² = 0.84)."
+          ],
+          "linkedinSummary": "Built an interpretable Scikit-Learn workload estimation tool to help undergraduates balance technical semester schedules."
+        }
+      ],
+      "aiSuggestedProjects": [
+        {
+          "id": "proj-rag-research",
+          "title": "Academic Paper & Lecture RAG Copilot",
+          "description": "Upload PDF lecture notes or research papers, chunk and embed paragraphs, and answer cited questions with confidence scores.",
+          "difficulty": "Intermediate",
+          "techStack": [
+            "Python",
+            "FastAPI",
+            "Vector DB",
+            "Gemini / LLM API",
+            "React"
+          ],
+          "estimatedTime": "2–3 weeks",
+          "relevantGoals": [
+            "Artificial Intelligence Engineer",
+            "Full-Stack Software Engineer"
+          ]
+        },
+        {
+          "id": "proj-eval-bench",
+          "title": "LLM Prompt & Latency Evaluation Harness",
+          "description": "Automated benchmark runner comparing prompt versions across accuracy rubrics, JSON schema compliance, and response time.",
+          "difficulty": "Advanced",
+          "techStack": [
+            "Python",
+            "PyTorch",
+            "FastAPI",
+            "SQLite",
+            "Docker"
+          ],
+          "estimatedTime": "3 weeks",
+          "relevantGoals": [
+            "Artificial Intelligence Engineer"
+          ]
+        }
+      ],
+      "savedOpportunityIds": [
+        "opp-gsoc",
+        "opp-mlh",
+        "opp-demo-ai-intern"
+      ],
+      "applications": [
+        {
+          "id": "app-demo-1",
+          "jobId": "job-ai-intern",
+          "title": "AI Engineering Intern — Applied LLM Systems",
+          "company": "Northstar AI (Demo)",
+          "status": "Interviewing",
+          "appliedAt": "2026-11-18",
+          "notes": "Completed initial screening; preparing RAG evaluation and FastAPI system design examples."
+        },
+        {
+          "id": "app-demo-2",
+          "jobId": "job-ml-grad",
+          "title": "Junior Machine Learning Engineer (New Grad)",
+          "company": "SignalPath Analytics (Demo)",
+          "status": "Saved",
+          "appliedAt": "2026-11-26",
+          "notes": "Need to strengthen Docker & PyTorch production deployment bullet points before applying."
+        }
+      ],
+      "identity": {
+        "headline": "CS Junior · Aspiring AI Engineer | Python, PyTorch & RAG Systems",
+        "bio": "Computer Science undergraduate passionate about building reliable, evaluation-driven AI systems. Experienced in Python, Scikit-Learn, FastAPI, and retrieval-augmented generation workflows.",
+        "resumeSummary": "Junior Computer Science student targeting Applied AI Engineering internships. Built citation-grounded RAG pipelines and reproducible Scikit-Learn evaluation workflows.",
+        "linkedinUrl": "https://www.linkedin.com",
+        "githubUrl": "https://github.com",
+        "portfolioSlug": "alex-rivera-ai",
+        "achievements": [
+          "Dean’s Honors List (Fall 2025 & Spring 2026)",
+          "Top 10 Finalist — Campus Applied AI Hackathon",
+          "Completed Machine Learning Specialization (DeepLearning.AI)"
+        ],
+        "linkedinSuggestions": [
+          "Pin your Syllabus RAG Assistant repository with architecture diagram and evaluation metrics in the Featured section.",
+          "Include FastAPI and Docker keywords in your Experience section to improve recruiter search visibility."
+        ],
+        "experiences": [
+          {
+            "id": "exp-1",
+            "role": "Undergraduate Research Assistant — Applied NLP Lab",
+            "organization": "Pacific State University",
+            "period": "May 2026 – Present",
+            "highlights": [
+              "Curated a 1,200-sample benchmark dataset for evaluating domain-specific retrieval precision.",
+              "Automated Python preprocessing scripts reducing data cleaning runtime by 45%."
+            ]
+          }
+        ]
+      },
+      "agentHistory": [
+        {
+          "id": "msg-welcome",
+          "role": "assistant",
+          "content": "Welcome back, Alex. Your AI Engineering readiness is climbing steadily—your Python and RAG fundamentals are strong, and your main leverage points right now are FastAPI & Model Serving (48%) and Git & Docker (52%). Completing your Intermediate RAG milestone and practicing technical system design for Northstar AI will give you the fastest boost.",
+          "timestamp": "2026-12-02T09:00:00.000Z",
+          "linkedActions": [
+            {
+              "label": "Continue Intermediate Roadmap",
+              "targetPage": "roadmap"
+            },
+            {
+              "label": "Practice AI Mock Interview",
+              "targetPage": "jobs"
+            }
+          ]
+        }
+      ],
+      "readiness": {
+        "overall": 71,
+        "skillsScore": 64,
+        "roadmapScore": 57,
+        "projectsScore": 80,
+        "learningScore": 75,
+        "profileScore": 100,
+        "missingSkills": [
+          "PyTorch",
+          "FastAPI & Model Serving",
+          "Git & Docker"
+        ]
+      }
+    }
+  }
+}
